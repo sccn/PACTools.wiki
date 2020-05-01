@@ -1,9 +1,10 @@
 # EEGLAB Event-Related PAC Tools
 * Welcome to the EEGLAB Event-Related PAC Tools wiki!
-* Phase-amplitude coupling in neurosciences
+* PAC in neurosciences
 * Methods implemented in the toolbox
   * Continuous signal
   * Epoched signal
+  * Single and multiple subjects analysis
 * Plugin architecture and workflow
    * Plug-in setup
 # Single-subject analysis
@@ -18,7 +19,8 @@
     * Computation
     * Visualization
 # Multiple-subject analysis
-* The EEGLAB STUDY
+* PAC on the EEGLAB STUDY
+* Understanding the outputs
 * Computing PAC from channels
 * Computing PAC for a cluster of Independent Components
 * Demos
