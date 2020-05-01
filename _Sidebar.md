@@ -4,7 +4,7 @@
 * Methods implemented in the toolbox
   * Continuous signal
   * Epoched signal
-  * Single and multiple subjects analysis
+  * Single and multiple subject analysis
 * Plugin architecture and workflow
    * Plug-in setup
 # Single-subject analysis
